@@ -54,13 +54,16 @@ class Tablero (
                             modifier = Modifier
                                 .size(30.dp)
                         ) {
-                            Text("${index}")
                         }
                     }
                 }
 
             }
         }
+    }
+
+    fun reiniciar() {
+        tablero = inicio
     }
 
     fun meterFicha(index: Int, jugador: Jugador): Int? {
